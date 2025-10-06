@@ -15,9 +15,16 @@ dist/
 dev.out.log
 dev.err.log
 
+# TypeScript build artifacts (should not be tracked)
+src/**/*.js
+src/**/*.map
+tsconfig.tsbuildinfo
+
+# Firebase cache
+.firebase/
+
 # Editor/OS
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
-

@@ -8,7 +8,7 @@
     "jsx": "react-jsx",
     "esModuleInterop": false,
     "allowJs": false,
-    "noEmit": false,
+    "noEmit": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noErrorTruncation": true,
@@ -21,4 +21,3 @@
   },
   "include": ["src"]
 }
-
